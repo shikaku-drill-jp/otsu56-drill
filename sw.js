@@ -1,5 +1,5 @@
 // オフライン用：一度開いたらファイルを端末に保存し、電波がなくても開ける
-const CACHE = 'otsu56-v1';
+const CACHE = 'otsu56-v2';
 const FILES = ['./', './index.html', './manifest.json', './icon-180.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
